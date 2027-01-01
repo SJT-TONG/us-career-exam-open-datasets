@@ -1,0 +1,43 @@
+id,position,job_family,suggested_min_raw_score,suggested_max_raw_score,suggested_range_label,delta_vs_global_median_24,recommended_pace_note,official_source_url,last_verified_date
+data-analytics-statistics,Data Analytics and Statistics,"Tech, Engineering & Data",24,50,24-50,0,Attempt ~29 Qs (~31s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+legal,Legal,"Finance, Accounting & Legal",24,50,24-50,0,Attempt ~29 Qs (~31s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+analyst,Analyst,"Tech, Engineering & Data",22,50,22-50,-2,Attempt ~26 Qs (~34s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+engineering,Engineering,"Tech, Engineering & Data",22,50,22-50,-2,Attempt ~26 Qs (~34s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+finance-manager,Finance Manager,"Finance, Accounting & Legal",22,50,22-50,-2,Attempt ~26 Qs (~34s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+medicine-healthcare,Medicine and Healthcare,"Healthcare, Education & Field",22,50,22-50,-2,Attempt ~26 Qs (~34s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+science-research,Science and Research,"Tech, Engineering & Data",22,50,22-50,-2,Attempt ~26 Qs (~34s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+senior-executive-leadership,Senior and Executive Leadership,Management & Operations,22,50,22-50,-2,Attempt ~26 Qs (~34s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+hr-manager,HR Manager,Management & Operations,21,50,21-50,-3,Attempt ~25 Qs (~36s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+it-computing-systems,IT and Computing Systems,"Tech, Engineering & Data",21,50,21-50,-3,Attempt ~25 Qs (~36s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+marketing-product,Marketing and Product,"Sales, Marketing & Customer",21,50,21-50,-3,Attempt ~25 Qs (~36s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+nursing,Nursing,"Healthcare, Education & Field",21,50,21-50,-3,Attempt ~25 Qs (~36s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+project-manager,Project Manager,Management & Operations,21,50,21-50,-3,Attempt ~25 Qs (~36s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+accounting,Accounting,"Finance, Accounting & Legal",20,50,20-50,-4,Attempt ~24 Qs (~37s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+architecture-drafting,Architecture and Drafting,"Tech, Engineering & Data",20,50,20-50,-4,Attempt ~24 Qs (~37s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+aviation,Aviation,"Healthcare, Education & Field",20,50,20-50,-4,Attempt ~24 Qs (~37s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+business-operations-specialist,Business Operations Specialist,Management & Operations,20,50,20-50,-4,Attempt ~24 Qs (~37s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+counselling-social-work,Counselling and Social Work,"Healthcare, Education & Field",20,50,20-50,-4,Attempt ~24 Qs (~37s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+education,Education,"Healthcare, Education & Field",20,50,20-50,-4,Attempt ~24 Qs (~37s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+financial-services,Financial Services,"Finance, Accounting & Legal",20,50,20-50,-4,Attempt ~24 Qs (~37s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+human-resources,Human Resources,Management & Operations,20,50,20-50,-4,Attempt ~24 Qs (~37s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+it-manager,IT Manager,"Tech, Engineering & Data",20,50,20-50,-4,Attempt ~24 Qs (~37s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+it-support,IT Support,"Tech, Engineering & Data",20,50,20-50,-4,Attempt ~24 Qs (~37s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+journalism-communications,Journalism and Communications,"Sales, Marketing & Customer",20,50,20-50,-4,Attempt ~24 Qs (~37s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+management,Management,Management & Operations,20,50,20-50,-4,Attempt ~24 Qs (~37s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+media-production,Media Production,"Sales, Marketing & Customer",20,50,20-50,-4,Attempt ~24 Qs (~37s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+sales-manager,Sales Manager,"Sales, Marketing & Customer",20,50,20-50,-4,Attempt ~24 Qs (~37s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+software-development,Software Development,"Tech, Engineering & Data",20,50,20-50,-4,Attempt ~24 Qs (~37s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+art-design,Art and Design,"Sales, Marketing & Customer",19,50,19-50,-5,Attempt ~23 Qs (~39s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+customer-service-manager,Customer Service Manager,"Sales, Marketing & Customer",19,50,19-50,-5,Attempt ~23 Qs (~39s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+emergency-protective,Emergency and Protective,"Healthcare, Education & Field",19,50,19-50,-5,Attempt ~23 Qs (~39s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+medical-assistance,Medical Assistance,"Healthcare, Education & Field",19,50,19-50,-5,Attempt ~23 Qs (~39s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+office-administrative-support,Office and Administrative Support,Management & Operations,19,50,19-50,-5,Attempt ~23 Qs (~39s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+paralegal-legal-support,Paralegal and Legal Support,"Finance, Accounting & Legal",19,50,19-50,-5,Attempt ~23 Qs (~39s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+production-manager-supervisor,Production Manager / Supervisor,Management & Operations,19,50,19-50,-5,Attempt ~23 Qs (~39s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+sales-account-executive,Sales / Account Executive,"Sales, Marketing & Customer",19,50,19-50,-5,Attempt ~23 Qs (~39s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+plant-operator,Plant Operator,"Healthcare, Education & Field",18,50,18-50,-6,Attempt ~22 Qs (~40s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+store-manager,Store Manager,Management & Operations,18,50,18-50,-6,Attempt ~22 Qs (~40s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+customer-service-representative,Customer Service Representative,"Sales, Marketing & Customer",17,50,17-50,-7,Attempt ~20 Qs (~45s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+retail-sales,Retail Sales,"Sales, Marketing & Customer",17,50,17-50,-7,Attempt ~20 Qs (~45s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+sales-representative,Sales Representative,"Sales, Marketing & Customer",17,50,17-50,-7,Attempt ~20 Qs (~45s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30
+service-technician,Service Technician,"Healthcare, Education & Field",17,50,17-50,-7,Attempt ~20 Qs (~45s/Q),https://www.criteriacorp.com/files/CCAT_SAMPLE.pdf,2026-12-30

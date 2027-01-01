@@ -1,0 +1,26 @@
+id,exam_id,exam_label,position,suggested_min_raw_score,suggested_max_raw_score,total_questions,time_limit_minutes,suggested_range_label,min_accuracy_pct,recommended_pace_note,official_source_url,last_verified_date
+wtma-electrician,wtma,WTMA (60Q / 30m),Electrician,47,56,60,30,47-56,78,Attempt ~56/60 (~32s/Q),https://www.criteriacorp.com/files/Criteria-Sample-WTMA.pdf,2026-12-31
+wtma-mechanic-maintenance-tech,wtma,WTMA (60Q / 30m),Mechanic / Maintenance Tech,46,54,60,30,46-54,77,Attempt ~55/60 (~32s/Q),https://www.criteriacorp.com/files/Criteria-Sample-WTMA.pdf,2026-12-31
+wtma-sales-mechanical-equipment,wtma,WTMA (60Q / 30m),Sales (Mechanical Equipment),46,54,60,30,46-54,77,Attempt ~55/60 (~32s/Q),https://www.criteriacorp.com/files/Criteria-Sample-WTMA.pdf,2026-12-31
+wtma-service-technician,wtma,WTMA (60Q / 30m),Service Technician (Install & Repair),46,53,60,30,46-53,77,Attempt ~55/60 (~32s/Q),https://www.criteriacorp.com/files/Criteria-Sample-WTMA.pdf,2026-12-31
+wtma-utility-worker,wtma,WTMA (60Q / 30m),Utility Worker,46,53,60,30,46-53,77,Attempt ~55/60 (~32s/Q),https://www.criteriacorp.com/files/Criteria-Sample-WTMA.pdf,2026-12-31
+wtma-oil-services-worker,wtma,WTMA (60Q / 30m),Oil Services Worker,45,53,60,30,45-53,75,Attempt ~53/60 (~33s/Q),https://www.criteriacorp.com/files/Criteria-Sample-WTMA.pdf,2026-12-31
+wtma-forklift-operator,wtma,WTMA (60Q / 30m),Forklift Operator,44,51,60,30,44-51,73,Attempt ~52/60 (~34s/Q),https://www.criteriacorp.com/files/Criteria-Sample-WTMA.pdf,2026-12-31
+wtma-manufacturing-production,wtma,WTMA (60Q / 30m),Manufacturing / Production,43,52,60,30,43-52,72,Attempt ~51/60 (~35s/Q),https://www.criteriacorp.com/files/Criteria-Sample-WTMA.pdf,2026-12-31
+wtma-warehouse,wtma,WTMA (60Q / 30m),Warehouse,42,52,60,30,42-52,70,Attempt ~50/60 (~36s/Q),https://www.criteriacorp.com/files/Criteria-Sample-WTMA.pdf,2026-12-31
+wtma-materials-handler,wtma,WTMA (60Q / 30m),Materials Handler,40,52,60,30,40-52,67,Attempt ~48/60 (~37s/Q),https://www.criteriacorp.com/files/Criteria-Sample-WTMA.pdf,2026-12-31
+cmra-engineering,cmra,CMRA (30Q / 15m),Engineering,18,30,30,15,18-30,60,Attempt ~22/30 (~40s/Q),https://www.criteriacorp.com/files/Criteria-Sample-CMRA.pdf,2026-12-31
+cmra-plant-operator,cmra,CMRA (30Q / 15m),Plant Operator,17,30,30,15,17-30,57,Attempt ~20/30 (~45s/Q),https://www.criteriacorp.com/files/Criteria-Sample-CMRA.pdf,2026-12-31
+cmra-front-line-supervision,cmra,CMRA (30Q / 15m),Front Line Supervision,16,30,30,15,16-30,53,Attempt ~19/30 (~47s/Q),https://www.criteriacorp.com/files/Criteria-Sample-CMRA.pdf,2026-12-31
+cmra-production-manager-supervisor,cmra,CMRA (30Q / 15m),Production Manager / Supervisor,16,30,30,15,16-30,53,Attempt ~19/30 (~47s/Q),https://www.criteriacorp.com/files/Criteria-Sample-CMRA.pdf,2026-12-31
+cmra-service-technician,cmra,CMRA (30Q / 15m),Service Technician,16,30,30,15,16-30,53,Attempt ~19/30 (~47s/Q),https://www.criteriacorp.com/files/Criteria-Sample-CMRA.pdf,2026-12-31
+cmra-trades-and-construction,cmra,CMRA (30Q / 15m),Trades and Construction,16,30,30,15,16-30,53,Attempt ~19/30 (~47s/Q),https://www.criteriacorp.com/files/Criteria-Sample-CMRA.pdf,2026-12-31
+cmra-mining-oil-gas-worker,cmra,CMRA (30Q / 15m),"Mining, Oil, and Gas Worker",15,30,30,15,15-30,50,Attempt ~18/30 (~50s/Q),https://www.criteriacorp.com/files/Criteria-Sample-CMRA.pdf,2026-12-31
+cmra-sales-representative,cmra,CMRA (30Q / 15m),Sales Representative,15,30,30,15,15-30,50,Attempt ~18/30 (~50s/Q),https://www.criteriacorp.com/files/Criteria-Sample-CMRA.pdf,2026-12-31
+cmra-driver,cmra,CMRA (30Q / 15m),Driver,14,30,30,15,14-30,47,Attempt ~17/30 (~52s/Q),https://www.criteriacorp.com/files/Criteria-Sample-CMRA.pdf,2026-12-31
+cmra-freight-and-distribution,cmra,CMRA (30Q / 15m),Freight and Distribution,14,30,30,15,14-30,47,Attempt ~17/30 (~52s/Q),https://www.criteriacorp.com/files/Criteria-Sample-CMRA.pdf,2026-12-31
+cmra-grounds-and-cleaning,cmra,CMRA (30Q / 15m),Grounds and Cleaning,14,30,30,15,14-30,47,Attempt ~17/30 (~52s/Q),https://www.criteriacorp.com/files/Criteria-Sample-CMRA.pdf,2026-12-31
+cmra-machinist-manufacturing,cmra,CMRA (30Q / 15m),Machinist / Manufacturing,14,30,30,15,14-30,47,Attempt ~17/30 (~52s/Q),https://www.criteriacorp.com/files/Criteria-Sample-CMRA.pdf,2026-12-31
+cmra-production-worker,cmra,CMRA (30Q / 15m),Production Worker,14,30,30,15,14-30,47,Attempt ~17/30 (~52s/Q),https://www.criteriacorp.com/files/Criteria-Sample-CMRA.pdf,2026-12-31
+cmra-retail-sales,cmra,CMRA (30Q / 15m),Retail Sales,14,30,30,15,14-30,47,Attempt ~17/30 (~52s/Q),https://www.criteriacorp.com/files/Criteria-Sample-CMRA.pdf,2026-12-31
+cmra-farming-agriculture-forestry,cmra,CMRA (30Q / 15m),"Farming, Agriculture and Forestry",13,30,30,15,13-30,43,Attempt ~16/30 (~56s/Q),https://www.criteriacorp.com/files/Criteria-Sample-CMRA.pdf,2026-12-31

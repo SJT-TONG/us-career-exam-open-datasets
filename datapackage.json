@@ -1,0 +1,630 @@
+{
+  "profile": "data-package",
+  "name": "us-career-exam-open-datasets",
+  "title": "US Career, Trade & Licensing Exam Open Benchmarks and Rules Datasets (2026\u20132027)",
+  "version": "2027.01.01",
+  "description": "Five open CSV/JSON reference datasets (10 files, 161 primary benchmark/jurisdiction rows plus 12 official exam format specifications) covering ASE fees & specs, 50-state+DC CNA rules, CCAT 42-position score ranges, US mechanical aptitude trade benchmarks (WTMA/CMRA/Ramsay/Bennett/ASVAB), and Wonderlic Classic/SLE/SLE-Q admission cutoffs \u2014 compiled and verified from primary official sources by TimedMock.",
+  "homepage": "https://timedmock.com/methodology",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero v1.0 Universal",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "TimedMock Editorial & Research",
+      "email": "support@timedmock.com",
+      "path": "https://timedmock.com",
+      "role": "publisher"
+    }
+  ],
+  "keywords": [
+    "career-exams",
+    "licensing-exams",
+    "cna-exam",
+    "ase-certification",
+    "ccat",
+    "mechanical-aptitude",
+    "wonderlic",
+    "open-data",
+    "frictionless-data",
+    "test-prep"
+  ],
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "ase-exam-fees-and-specs-csv",
+      "title": "ASE Automotive & Specialist Certification Exam Fees and Specs (A1\u2013L4) (CSV)",
+      "description": "Official ASE per-order registration fee ($34), per-test fees ($62 standard / $124 L-series), $186 recertification test-fee cap, Renewal App pricing, scored vs. unscored research item counts, and time limits across 15 core ASE tests.",
+      "path": "datasets/ase-exam-fees-and-specs.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 5408,
+      "hash": "sha256:e8fbd442169e900169221bd3169f75d0a6bf47b93a9da39a16f845640f6153d3",
+      "rowCount": 15,
+      "licenses": [
+        {
+          "name": "CC0-1.0",
+          "title": "Creative Commons Zero v1.0 Universal",
+          "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "canonicalPage": "https://timedmock.com/ase-exam-cost-calculator",
+      "liveDownloadUrl": "https://timedmock.com/data/ase-exam-fees-and-specs.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "code",
+            "type": "string"
+          },
+          {
+            "name": "recert_code",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "group",
+            "type": "string"
+          },
+          {
+            "name": "fee_tier",
+            "type": "string"
+          },
+          {
+            "name": "registration_fee_per_order_usd",
+            "type": "integer"
+          },
+          {
+            "name": "initial_fee_usd",
+            "type": "integer"
+          },
+          {
+            "name": "recert_fee_usd",
+            "type": "integer"
+          },
+          {
+            "name": "recert_order_test_fee_cap_usd",
+            "type": "integer"
+          },
+          {
+            "name": "initial_scored_questions",
+            "type": "integer"
+          },
+          {
+            "name": "initial_research_questions",
+            "type": "integer"
+          },
+          {
+            "name": "initial_total_questions",
+            "type": "integer"
+          },
+          {
+            "name": "initial_minutes",
+            "type": "integer"
+          },
+          {
+            "name": "initial_pace_sec_per_q",
+            "type": "integer"
+          },
+          {
+            "name": "recert_questions",
+            "type": "integer"
+          },
+          {
+            "name": "recert_minutes",
+            "type": "integer"
+          },
+          {
+            "name": "recert_pace_sec_per_q",
+            "type": "integer"
+          },
+          {
+            "name": "recert_available",
+            "type": "boolean"
+          },
+          {
+            "name": "master_auto_core",
+            "type": "boolean"
+          },
+          {
+            "name": "renewal_app_eligible",
+            "type": "string"
+          },
+          {
+            "name": "required_experience_years",
+            "type": "integer"
+          },
+          {
+            "name": "training_substitution_max_years",
+            "type": "number"
+          },
+          {
+            "name": "prerequisites",
+            "type": "string"
+          },
+          {
+            "name": "official_study_guide_url",
+            "type": "string"
+          },
+          {
+            "name": "timedmock_practice_url",
+            "type": "string"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          },
+          {
+            "name": "last_verified_date",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "data-resource",
+      "name": "ase-exam-fees-and-specs-json",
+      "title": "ASE Automotive & Specialist Certification Exam Fees and Specs (A1\u2013L4) (JSON)",
+      "description": "Official ASE per-order registration fee ($34), per-test fees ($62 standard / $124 L-series), $186 recertification test-fee cap, Renewal App pricing, scored vs. unscored research item counts, and time limits across 15 core ASE tests.",
+      "path": "datasets/ase-exam-fees-and-specs.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 18350,
+      "hash": "sha256:53412e50b37fdec76ca77e93a86a000749d5c30b43bd0378a8c7887fb872c1d9",
+      "rowCount": 15,
+      "licenses": [
+        {
+          "name": "CC0-1.0",
+          "title": "Creative Commons Zero v1.0 Universal",
+          "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "canonicalPage": "https://timedmock.com/ase-exam-cost-calculator",
+      "liveDownloadUrl": "https://timedmock.com/data/ase-exam-fees-and-specs.json"
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "cna-state-exam-rules-csv",
+      "title": "US 50-State + DC CNA Exam Vendors, Fees, 42 CFR 483.154 Attempt Limits & Pacing (CSV)",
+      "description": "Jurisdiction-by-jurisdiction reference of Certified Nursing Assistant (CNA / STNA / LNA) testing vendors (Headmaster, Credentia, Prometric, State-Run, Multi-Vendor), written item counts and time limits, initial and retake fees, federal 42 CFR 483.154 attempt caps, and minimum training hours across all 50 US states and DC.",
+      "path": "datasets/cna-state-exam-rules.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 24322,
+      "hash": "sha256:9637175c8e353da564cd32fc5d264947f46d0e3d1db273c051f87e3d908eb129",
+      "rowCount": 51,
+      "licenses": [
+        {
+          "name": "CC0-1.0",
+          "title": "Creative Commons Zero v1.0 Universal",
+          "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "canonicalPage": "https://timedmock.com/cna-exam-rules-by-state",
+      "liveDownloadUrl": "https://timedmock.com/data/cna-state-exam-rules.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "state_code",
+            "type": "string"
+          },
+          {
+            "name": "state_name",
+            "type": "string"
+          },
+          {
+            "name": "vendor",
+            "type": "string"
+          },
+          {
+            "name": "vendor_detail",
+            "type": "string"
+          },
+          {
+            "name": "written_questions",
+            "type": "integer"
+          },
+          {
+            "name": "written_minutes",
+            "type": "integer"
+          },
+          {
+            "name": "target_pace_sec_per_q",
+            "type": "integer"
+          },
+          {
+            "name": "written_pass_note",
+            "type": "string"
+          },
+          {
+            "name": "skills_task_count",
+            "type": "integer"
+          },
+          {
+            "name": "initial_fee_usd",
+            "type": "string"
+          },
+          {
+            "name": "initial_fee_num",
+            "type": "integer"
+          },
+          {
+            "name": "written_retake_fee_usd",
+            "type": "integer"
+          },
+          {
+            "name": "skills_retake_fee_usd",
+            "type": "integer"
+          },
+          {
+            "name": "max_attempts_before_retrain",
+            "type": "integer"
+          },
+          {
+            "name": "unlimited_attempts_within_window",
+            "type": "boolean"
+          },
+          {
+            "name": "attempt_window_months",
+            "type": "integer"
+          },
+          {
+            "name": "min_training_hours",
+            "type": "integer"
+          },
+          {
+            "name": "retraining_cost_min_usd",
+            "type": "integer"
+          },
+          {
+            "name": "retraining_cost_max_usd",
+            "type": "integer"
+          },
+          {
+            "name": "official_registry_url",
+            "type": "string"
+          },
+          {
+            "name": "official_handbook_url",
+            "type": "string"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          },
+          {
+            "name": "last_verified_date",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "data-resource",
+      "name": "cna-state-exam-rules-json",
+      "title": "US 50-State + DC CNA Exam Vendors, Fees, 42 CFR 483.154 Attempt Limits & Pacing (JSON)",
+      "description": "Jurisdiction-by-jurisdiction reference of Certified Nursing Assistant (CNA / STNA / LNA) testing vendors (Headmaster, Credentia, Prometric, State-Run, Multi-Vendor), written item counts and time limits, initial and retake fees, federal 42 CFR 483.154 attempt caps, and minimum training hours across all 50 US states and DC.",
+      "path": "datasets/cna-state-exam-rules.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 57592,
+      "hash": "sha256:cbe8c36325eaac7638f38a5a792f5fd986c4ad019cfe201e8a1116499828874a",
+      "rowCount": 51,
+      "licenses": [
+        {
+          "name": "CC0-1.0",
+          "title": "Creative Commons Zero v1.0 Universal",
+          "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "canonicalPage": "https://timedmock.com/cna-exam-rules-by-state",
+      "liveDownloadUrl": "https://timedmock.com/data/cna-state-exam-rules.json"
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "ccat-score-ranges-by-position-csv",
+      "title": "Criteria Cognitive Aptitude Test (CCAT) Official 42-Position Suggested Score Ranges (CSV)",
+      "description": "All 42 job-position suggested CCAT raw score ranges (out of 50) from Criteria Corp's official Sample Score Report, paired with 15-minute / 50-question pacing specs (18.0s/Q, no calculator, no guessing penalty) and official source links.",
+      "path": "datasets/ccat-score-ranges-by-position.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 7189,
+      "hash": "sha256:44333d73b7bb688f76f04cc581615ec322ae3645d8bd8d0353370882a3216b55",
+      "rowCount": 42,
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "title": "Creative Commons Attribution 4.0 International",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "canonicalPage": "https://timedmock.com/ccat-practice-test",
+      "liveDownloadUrl": "https://timedmock.com/data/ccat-score-ranges-by-position.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "position",
+            "type": "string"
+          },
+          {
+            "name": "job_family",
+            "type": "string"
+          },
+          {
+            "name": "suggested_min_raw_score",
+            "type": "integer"
+          },
+          {
+            "name": "suggested_max_raw_score",
+            "type": "integer"
+          },
+          {
+            "name": "suggested_range_label",
+            "type": "string"
+          },
+          {
+            "name": "delta_vs_global_median_24",
+            "type": "integer"
+          },
+          {
+            "name": "recommended_pace_note",
+            "type": "string"
+          },
+          {
+            "name": "official_source_url",
+            "type": "string"
+          },
+          {
+            "name": "last_verified_date",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "data-resource",
+      "name": "ccat-score-ranges-by-position-json",
+      "title": "Criteria Cognitive Aptitude Test (CCAT) Official 42-Position Suggested Score Ranges (JSON)",
+      "description": "All 42 job-position suggested CCAT raw score ranges (out of 50) from Criteria Corp's official Sample Score Report, paired with 15-minute / 50-question pacing specs (18.0s/Q, no calculator, no guessing penalty) and official source links.",
+      "path": "datasets/ccat-score-ranges-by-position.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 21486,
+      "hash": "sha256:604a088490964101c409c1cc865899e58dd708a26bfb9a37daea89804bd13e31",
+      "rowCount": 42,
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "title": "Creative Commons Attribution 4.0 International",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "canonicalPage": "https://timedmock.com/ccat-practice-test",
+      "liveDownloadUrl": "https://timedmock.com/data/ccat-score-ranges-by-position.json"
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "mechanical-aptitude-exam-benchmarks-csv",
+      "title": "US Mechanical Aptitude Exam Specs (7 Formats) & Official WTMA/CMRA Trade Score Ranges (CSV)",
+      "description": "Comparison of 7 major US mechanical aptitude tests (Wiesen WTMA, Criteria CMRA, Ramsay MAT-5, Ramsay MultiCraft A7, Bennett BMCT-II, CAT-ASVAB MC, P&P-ASVAB MC) plus all 25 official Criteria Corp suggested raw score ranges for trade and technical roles.",
+      "path": "datasets/mechanical-aptitude-exam-benchmarks.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 4819,
+      "hash": "sha256:f8e7083c52d0b82b22f5b98b4b1df16a6f72c7139c4cf152fe741c9604422ae7",
+      "rowCount": 25,
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "title": "Creative Commons Attribution 4.0 International",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "canonicalPage": "https://timedmock.com/mechanical-aptitude-test",
+      "liveDownloadUrl": "https://timedmock.com/data/mechanical-aptitude-exam-benchmarks.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "exam_id",
+            "type": "string"
+          },
+          {
+            "name": "exam_label",
+            "type": "string"
+          },
+          {
+            "name": "position",
+            "type": "string"
+          },
+          {
+            "name": "suggested_min_raw_score",
+            "type": "integer"
+          },
+          {
+            "name": "suggested_max_raw_score",
+            "type": "integer"
+          },
+          {
+            "name": "total_questions",
+            "type": "integer"
+          },
+          {
+            "name": "time_limit_minutes",
+            "type": "integer"
+          },
+          {
+            "name": "suggested_range_label",
+            "type": "string"
+          },
+          {
+            "name": "min_accuracy_pct",
+            "type": "integer"
+          },
+          {
+            "name": "recommended_pace_note",
+            "type": "string"
+          },
+          {
+            "name": "official_source_url",
+            "type": "string"
+          },
+          {
+            "name": "last_verified_date",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "data-resource",
+      "name": "mechanical-aptitude-exam-benchmarks-json",
+      "title": "US Mechanical Aptitude Exam Specs (7 Formats) & Official WTMA/CMRA Trade Score Ranges (JSON)",
+      "description": "Comparison of 7 major US mechanical aptitude tests (Wiesen WTMA, Criteria CMRA, Ramsay MAT-5, Ramsay MultiCraft A7, Bennett BMCT-II, CAT-ASVAB MC, P&P-ASVAB MC) plus all 25 official Criteria Corp suggested raw score ranges for trade and technical roles.",
+      "path": "datasets/mechanical-aptitude-exam-benchmarks.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 21547,
+      "hash": "sha256:c57314e69ac78575daa16fd2d6215dff13e2055cc7300ec852ccef6a1b93281d",
+      "rowCount": 25,
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "title": "Creative Commons Attribution 4.0 International",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "canonicalPage": "https://timedmock.com/mechanical-aptitude-test",
+      "liveDownloadUrl": "https://timedmock.com/data/mechanical-aptitude-exam-benchmarks.json"
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "wonderlic-score-ranges-by-occupation-csv",
+      "title": "Wonderlic Exam Specs (5 Formats) & 28 Verified Score Benchmarks (27 College SLE Cutoffs + Official Baseline) (CSV)",
+      "description": "Structured reference comparing 5 official Wonderlic formats (Classic 50Q/12m WPT-R, Wonderlic Select, SLE 50Q/12m, SLE-Q 30Q/8m, WBST/ATB) plus 28 verified score benchmarks (official ~20 population baseline and 27 published college program SLE admission cutoffs with official catalog links).",
+      "path": "datasets/wonderlic-score-ranges-by-occupation.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 10018,
+      "hash": "sha256:94d2c29280839834388ff04e985c650242636bdfd96c24b998c4b66da80c0595",
+      "rowCount": 28,
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "title": "Creative Commons Attribution 4.0 International",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "canonicalPage": "https://timedmock.com/wonderlic-practice-test",
+      "liveDownloadUrl": "https://timedmock.com/data/wonderlic-score-ranges-by-occupation.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "program",
+            "type": "string"
+          },
+          {
+            "name": "institution",
+            "type": "string"
+          },
+          {
+            "name": "career_family",
+            "type": "string"
+          },
+          {
+            "name": "exam_format",
+            "type": "string"
+          },
+          {
+            "name": "min_raw_score",
+            "type": "integer"
+          },
+          {
+            "name": "max_raw_score",
+            "type": "integer"
+          },
+          {
+            "name": "range_label",
+            "type": "string"
+          },
+          {
+            "name": "delta_vs_classic_mean_20",
+            "type": "integer"
+          },
+          {
+            "name": "secondary_exam_note",
+            "type": "string"
+          },
+          {
+            "name": "recommended_pace_note",
+            "type": "string"
+          },
+          {
+            "name": "source_label",
+            "type": "string"
+          },
+          {
+            "name": "official_source_url",
+            "type": "string"
+          },
+          {
+            "name": "last_verified_date",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "data-resource",
+      "name": "wonderlic-score-ranges-by-occupation-json",
+      "title": "Wonderlic Exam Specs (5 Formats) & 28 Verified Score Benchmarks (27 College SLE Cutoffs + Official Baseline) (JSON)",
+      "description": "Structured reference comparing 5 official Wonderlic formats (Classic 50Q/12m WPT-R, Wonderlic Select, SLE 50Q/12m, SLE-Q 30Q/8m, WBST/ATB) plus 28 verified score benchmarks (official ~20 population baseline and 27 published college program SLE admission cutoffs with official catalog links).",
+      "path": "datasets/wonderlic-score-ranges-by-occupation.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 27433,
+      "hash": "sha256:ed45c3cdb3af802e1ebf8e6c39a1c494fc26e2851d58ed8e9867fb398bcf39dd",
+      "rowCount": 28,
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "title": "Creative Commons Attribution 4.0 International",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "canonicalPage": "https://timedmock.com/wonderlic-practice-test",
+      "liveDownloadUrl": "https://timedmock.com/data/wonderlic-score-ranges-by-occupation.json"
+    }
+  ]
+}
