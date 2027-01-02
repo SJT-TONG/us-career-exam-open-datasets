@@ -2,10 +2,10 @@
 
 Open, source-verified CSV and JSON reference tables for **US career, healthcare licensing, automotive certification, and pre-employment aptitude exams**, compiled and maintained by [TimedMock](https://timedmock.com/).
 
-Every file in [`datasets/`](datasets/) is a **byte-for-byte mirror** of the live public data endpoints at `https://timedmock.com/data/*` and is checksummed in [`datapackage.json`](datapackage.json) (**5 datasets, 10 files, 161 primary benchmark/rule records plus 12 official exam format specifications**).
+Every file in [`datasets/`](datasets/) is a **byte-for-byte mirror** of the live public data endpoints at `https://timedmock.com/data/*` and is checksummed in [`datapackage.json`](datapackage.json) (**7 datasets, 14 files, 215 primary benchmark/rule/knowledge-area records plus official exam format specs, 12 federal pharmacy cutoffs, and 2025 PTCB pass rates**).
 
 - **Two datasets (`CC0 1.0`)**: ASE certification fees/specs (15 exams) and US 50-state + DC CNA exam vendors, fees, and 42 CFR 483.154 attempt caps (51 jurisdictions).
-- **Three datasets (`CC BY 4.0`)**: Criteria CCAT suggested score ranges (42 roles), US mechanical aptitude formats & WTMA/CMRA trade score ranges (7 formats + 25 trade benchmarks), and Wonderlic Classic/SLE/SLE-Q formats & published college cutoffs (5 formats + 28 benchmarks).
+- **Five datasets (`CC BY 4.0`)**: Criteria CCAT suggested score ranges (42 roles), US mechanical aptitude formats & WTMA/CMRA trade score ranges (7 formats + 25 trade benchmarks), Wonderlic Classic/SLE/SLE-Q formats & published college benchmarks (5 formats + 28 benchmarks), US Military ASVAB AFQT & Army/Air Force career line-score cutoffs (30 careers + 6-branch floors), and US PTCB PTCE 2026 Content Outline v1.4 (24 knowledge areas + 12 federal pharmacy cutoffs + 2025 pass rates).
 
 ---
 
@@ -17,7 +17,9 @@ Every file in [`datasets/`](datasets/) is a **byte-for-byte mirror** of the live
 | **US 50-State + DC CNA Exam Rules & Attempt Caps** | `2026-12-25` | 51 | `CC0-1.0` | [`cna-state-exam-rules.csv`](datasets/cna-state-exam-rules.csv) · [`cna-state-exam-rules.json`](datasets/cna-state-exam-rules.json) | [CNA Exam Cost, Vendors & Rules by State](https://timedmock.com/cna-exam-rules-by-state) |
 | **Criteria CCAT Official 42-Position Score Ranges** | `2026-12-30` | 42 | `CC-BY-4.0` | [`ccat-score-ranges-by-position.csv`](datasets/ccat-score-ranges-by-position.csv) · [`ccat-score-ranges-by-position.json`](datasets/ccat-score-ranges-by-position.json) | [Free CCAT Practice Test (5-Min Timed Mock)](https://timedmock.com/ccat-practice-test) |
 | **US Mechanical Aptitude Formats & WTMA/CMRA Benchmarks** | `2026-12-31` | 25 (+7 formats) | `CC-BY-4.0` | [`mechanical-aptitude-exam-benchmarks.csv`](datasets/mechanical-aptitude-exam-benchmarks.csv) · [`mechanical-aptitude-exam-benchmarks.json`](datasets/mechanical-aptitude-exam-benchmarks.json) | [Free Mechanical Aptitude Practice Test](https://timedmock.com/mechanical-aptitude-test) |
-| **Wonderlic Formats & Verified College SLE Cutoffs** | `2027-01-01` | 28 (+5 formats) | `CC-BY-4.0` | [`wonderlic-score-ranges-by-occupation.csv`](datasets/wonderlic-score-ranges-by-occupation.csv) · [`wonderlic-score-ranges-by-occupation.json`](datasets/wonderlic-score-ranges-by-occupation.json) | [Free Wonderlic Practice Test (Classic & SLE-Q)](https://timedmock.com/wonderlic-practice-test) |
+| **Wonderlic Formats & Verified College SLE Benchmarks** | `2027-01-01` | 28 (+5 formats) | `CC-BY-4.0` | [`wonderlic-score-ranges-by-occupation.csv`](datasets/wonderlic-score-ranges-by-occupation.csv) · [`wonderlic-score-ranges-by-occupation.json`](datasets/wonderlic-score-ranges-by-occupation.json) | [Free Wonderlic Practice Test (Classic & SLE-Q)](https://timedmock.com/wonderlic-practice-test) |
+| **US Military ASVAB AFQT & Army/AF Line-Score Cutoffs** | `2027-01-02` | 30 (+6 branches) | `CC-BY-4.0` | [`asvab-afqt-and-line-score-cutoffs.csv`](datasets/asvab-afqt-and-line-score-cutoffs.csv) · [`asvab-afqt-and-line-score-cutoffs.json`](datasets/asvab-afqt-and-line-score-cutoffs.json) | [Free ASVAB Practice Test & AFQT Calculator](https://timedmock.com/asvab-practice-test) |
+| **US PTCB PTCE 2026 Blueprint & Federal Pharmacy Cutoffs** | `2027-01-02` | 24 (+12 laws) | `CC-BY-4.0` | [`ptcb-ptce-2026-blueprint-and-benchmarks.csv`](datasets/ptcb-ptce-2026-blueprint-and-benchmarks.csv) · [`ptcb-ptce-2026-blueprint-and-benchmarks.json`](datasets/ptcb-ptce-2026-blueprint-and-benchmarks.json) | [Free PTCB Practice Test & Pharmacy Math Bench](https://timedmock.com/ptcb-practice-test) |
 
 ### Companion Free Timed Practice Tools
 
@@ -101,6 +103,22 @@ Interactive Classic & SLE-Q mock: [https://timedmock.com/wonderlic-practice-test
 
 Includes Wonderlic's official `~20` general adult population baseline plus **27 published college program SLE admission cutoffs** (e.g., BSN `22–50`, Nursing RN `22–50`, Surgical Technology `22–50`, Diagnostic Medical Sonography `21–50`) with direct links to official catalog pages.
 
+### 6. US Military ASVAB AFQT & Army/Air Force Career Cutoffs (`asvab-afqt-and-line-score-cutoffs`)
+
+Source files: [`datasets/asvab-afqt-and-line-score-cutoffs.csv`](datasets/asvab-afqt-and-line-score-cutoffs.csv) · [`datasets/asvab-afqt-and-line-score-cutoffs.json`](datasets/asvab-afqt-and-line-score-cutoffs.json)  
+Interactive AFQT & line-score calculator: [https://timedmock.com/asvab-practice-test](https://timedmock.com/asvab-practice-test)
+
+- **Official Formats & Statutory Rules (verified `2027-01-02`)**: CAT-ASVAB (`135` scored items / `197` min) vs. P&P-ASVAB (`225` items / `149` min), AFQT Categories I–V (`10 U.S.C. § 520` & `32 CFR § 66.6`), 6-branch minimum enlistment floors, retest wait windows (`1m / 1m / 6m`), `20`-point C-Test trigger, and PiCAT `48h` / `45d` verification rules.
+- **30 Career Line-Score Benchmarks**: All 10 Army Aptitude Area composites (`CL`, `CO`, `EL`, `FA`, `GM`, `GT`, `MM`, `OF`, `SC`, `ST`) and 20 live-verified Air Force enlisted AFSC MAGE cutoffs (`G30` through `M80 & E88`).
+
+### 7. US PTCB PTCE 2026 Content Outline & Federal Pharmacy Cutoffs (`ptcb-ptce-2026-blueprint-and-benchmarks`)
+
+Source files: [`datasets/ptcb-ptce-2026-blueprint-and-benchmarks.csv`](datasets/ptcb-ptce-2026-blueprint-and-benchmarks.csv) · [`datasets/ptcb-ptce-2026-blueprint-and-benchmarks.json`](datasets/ptcb-ptce-2026-blueprint-and-benchmarks.json)  
+Interactive timed diagnostic & pharmacy math bench: [https://timedmock.com/ptcb-practice-test](https://timedmock.com/ptcb-practice-test)
+
+- **January 6, 2026 PTCE Content Outline v1.4**: `90` questions (`80` scored + `10` pretest) in `110` min (`73.3s/Q`), passing scaled score `1,400` (`1,000–1,600`), `$129` exam fee, `$55` 2-year renewal (`20` CE hrs). Domain weights: Medications `35.00%` (`-5pp`), Federal Requirements `18.75%` (`+6.25pp`), Patient Safety & QA `23.75%` (`-2.5pp`), Order Entry & Processing `22.50%` (`+1.25pp`).
+- **24 Official Knowledge Areas (`9` `*` calc-flagged) + 12 Verbatim-Verified Federal Cutoffs + 2025 Pass Rates**: Direct eCFR/DEA/EPA citations (`21 CFR §§ 1306.12, 1306.22, 1306.25, 1301.76(b), 1305.03, 1304.11, 1317.95, 7.3, 207.33`, `40 CFR § 266.505`, `16 CFR § 1700.14`, CMEA `21 U.S.C. § 830`) and official 2025 PTCB credential stats (`69%` PTCE pass rate across `49,253` exams; `313,556` active CPhTs).
+
 ---
 
 ## Quick Usage & Integrity Verification
@@ -127,6 +145,6 @@ python3 scripts/verify_datasets.py --live
 ## Licensing & Independence Disclaimer
 
 - **CC0 1.0 Public Domain**: `ase-exam-fees-and-specs.{csv,json}`, `cna-state-exam-rules.{csv,json}`, `scripts/verify_datasets.py`.
-- **CC BY 4.0 Attribution**: `ccat-score-ranges-by-position.{csv,json}`, `mechanical-aptitude-exam-benchmarks.{csv,json}`, `wonderlic-score-ranges-by-occupation.{csv,json}`, `README.md`, `datapackage.json`, `CITATION.cff`.
+- **CC BY 4.0 Attribution**: `ccat-score-ranges-by-position.{csv,json}`, `mechanical-aptitude-exam-benchmarks.{csv,json}`, `wonderlic-score-ranges-by-occupation.{csv,json}`, `asvab-afqt-and-line-score-cutoffs.{csv,json}`, `ptcb-ptce-2026-blueprint-and-benchmarks.{csv,json}`, `README.md`, `datapackage.json`, `CITATION.cff`.
 
-TimedMock is an independent test-preparation publisher and is **not affiliated with, sponsored by, or endorsed by** ASE, Criteria Corp, Wonderlic, Inc., Ramsay Corporation, Pearson TalentLens, PAR, Credentia, Headmaster, Prometric, HSPA, or the U.S. Department of Defense. Always verify current exam fees, policies, and score requirements with the official testing administrator.
+TimedMock is an independent test-preparation publisher and is **not affiliated with, sponsored by, or endorsed by** ASE, Criteria Corp, Wonderlic, Inc., Ramsay Corporation, Pearson TalentLens, PAR, Credentia, Headmaster, Prometric, HSPA, PTCB, Pearson VUE, NHA, or the U.S. Department of Defense. Always verify current exam fees, policies, and score requirements with the official testing administrator.

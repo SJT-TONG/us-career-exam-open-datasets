@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you cite or reuse these open career and licensing exam benchmark datasets, please cite this repository or the canonical TimedMock dataset page."
 title: "US Career, Trade & Licensing Exam Open Benchmarks and Rules Datasets (2026–2027)"
-version: "2027.01.01"
-date-released: "2027-01-01"
+version: "2027.01.02"
+date-released: "2027-01-02"
 url: "https://github.com/SJT-TONG/us-career-exam-open-datasets"
 repository-code: "https://github.com/SJT-TONG/us-career-exam-open-datasets"
 authors:
@@ -16,6 +16,8 @@ keywords:
   - ccat-score-ranges
   - mechanical-aptitude
   - wonderlic-cutoffs
+  - asvab-cutoffs
+  - ptcb-ptce-2026
   - open-data
 license:
   - CC0-1.0

@@ -1,9 +1,9 @@
 {
   "profile": "data-package",
   "name": "us-career-exam-open-datasets",
-  "title": "US Career, Trade & Licensing Exam Open Benchmarks and Rules Datasets (2026\u20132027)",
-  "version": "2027.01.01",
-  "description": "Five open CSV/JSON reference datasets (10 files, 161 primary benchmark/jurisdiction rows plus 12 official exam format specifications) covering ASE fees & specs, 50-state+DC CNA rules, CCAT 42-position score ranges, US mechanical aptitude trade benchmarks (WTMA/CMRA/Ramsay/Bennett/ASVAB), and Wonderlic Classic/SLE/SLE-Q admission cutoffs \u2014 compiled and verified from primary official sources by TimedMock.",
+  "title": "US Career, Trade & Licensing Exam Open Benchmarks and Rules Datasets (2026–2027)",
+  "version": "2027.01.02",
+  "description": "Seven open CSV/JSON reference datasets (14 files, 215 primary benchmark/jurisdiction/knowledge-area rows plus official exam format specs, 12 federal pharmacy statutory cutoffs, and 2025 PTCB pass rates) covering ASE fees & specs, 50-state+DC CNA rules, CCAT 42-position ranges, US mechanical aptitude benchmarks, Wonderlic Classic/SLE/SLE-Q benchmarks, ASVAB AFQT & Army/Air Force line-score cutoffs, and the 2026 PTCB PTCE Content Outline — compiled and verified from primary official sources by TimedMock.",
   "homepage": "https://timedmock.com/methodology",
   "licenses": [
     {
@@ -35,13 +35,18 @@
     "wonderlic",
     "open-data",
     "frictionless-data",
-    "test-prep"
+    "test-prep",
+    "asvab",
+    "afqt",
+    "ptcb",
+    "ptce",
+    "pharmacy-technician"
   ],
   "resources": [
     {
       "profile": "tabular-data-resource",
       "name": "ase-exam-fees-and-specs-csv",
-      "title": "ASE Automotive & Specialist Certification Exam Fees and Specs (A1\u2013L4) (CSV)",
+      "title": "ASE Automotive & Specialist Certification Exam Fees and Specs (A1–L4) (CSV)",
       "description": "Official ASE per-order registration fee ($34), per-test fees ($62 standard / $124 L-series), $186 recertification test-fee cap, Renewal App pricing, scored vs. unscored research item counts, and time limits across 15 core ASE tests.",
       "path": "datasets/ase-exam-fees-and-specs.csv",
       "format": "csv",
@@ -175,7 +180,7 @@
     {
       "profile": "data-resource",
       "name": "ase-exam-fees-and-specs-json",
-      "title": "ASE Automotive & Specialist Certification Exam Fees and Specs (A1\u2013L4) (JSON)",
+      "title": "ASE Automotive & Specialist Certification Exam Fees and Specs (A1–L4) (JSON)",
       "description": "Official ASE per-order registration fee ($34), per-test fees ($62 standard / $124 L-series), $186 recertification test-fee cap, Renewal App pricing, scored vs. unscored research item counts, and time limits across 15 core ASE tests.",
       "path": "datasets/ase-exam-fees-and-specs.json",
       "format": "json",
@@ -625,6 +630,218 @@
       ],
       "canonicalPage": "https://timedmock.com/wonderlic-practice-test",
       "liveDownloadUrl": "https://timedmock.com/data/wonderlic-score-ranges-by-occupation.json"
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "asvab-afqt-and-line-score-cutoffs-csv",
+      "title": "US Military ASVAB AFQT & Army/Air Force Career Line-Score Cutoffs (30 Records) (CSV)",
+      "description": "Official U.S. DoD ASVAB career line-score cutoffs spanning all 10 Army Aptitude Area composites (CL, CO, EL, FA, GM, GT, MM, OF, SC, ST) and 20 live-verified Air Force enlisted AFSC MAGE requirements with direct official source URLs.",
+      "path": "datasets/asvab-afqt-and-line-score-cutoffs.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 8634,
+      "hash": "sha256:337674aeca97cef551cdca4ecb2b77271ceb30ba70916bd4e2e4a6cf747198ab",
+      "rowCount": 30,
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "title": "Creative Commons Attribution 4.0 International",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "canonicalPage": "https://timedmock.com/asvab-practice-test",
+      "liveDownloadUrl": "https://timedmock.com/data/asvab-afqt-and-line-score-cutoffs.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "branch",
+            "type": "string"
+          },
+          {
+            "name": "family",
+            "type": "string"
+          },
+          {
+            "name": "code",
+            "type": "string"
+          },
+          {
+            "name": "title",
+            "type": "string"
+          },
+          {
+            "name": "score_system",
+            "type": "string"
+          },
+          {
+            "name": "requirement_label",
+            "type": "string"
+          },
+          {
+            "name": "primary_metric",
+            "type": "string"
+          },
+          {
+            "name": "min_score_numeric",
+            "type": "integer"
+          },
+          {
+            "name": "secondary_metric",
+            "type": "string"
+          },
+          {
+            "name": "subtest_formula",
+            "type": "string"
+          },
+          {
+            "name": "source_label",
+            "type": "string"
+          },
+          {
+            "name": "official_source_url",
+            "type": "string"
+          },
+          {
+            "name": "last_verified_date",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "data-resource",
+      "name": "asvab-afqt-and-line-score-cutoffs-json",
+      "title": "US Military ASVAB CAT/P&P Specs, 6-Branch Minimums & 30 Army/Air Force Career Cutoffs (JSON)",
+      "description": "Complete structured reference covering official CAT-ASVAB (135Q/197m) and P&P-ASVAB (225Q/149m) subtest specs & reliability, AFQT Categories I-V (10 U.S.C. 520 & 32 CFR 66.6), 6-branch enlistment floors, Army 10-composite and Air Force MAGE formulas, and 30 official career cutoffs.",
+      "path": "datasets/asvab-afqt-and-line-score-cutoffs.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 43577,
+      "hash": "sha256:b8b167d78f1cc815ca666ec25c43069df6d36f3c1e495d353b1504cafdf81a98",
+      "rowCount": 30,
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "title": "Creative Commons Attribution 4.0 International",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "canonicalPage": "https://timedmock.com/asvab-practice-test",
+      "liveDownloadUrl": "https://timedmock.com/data/asvab-afqt-and-line-score-cutoffs.json"
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "ptcb-ptce-2026-blueprint-and-benchmarks-csv",
+      "title": "US PTCB PTCE 2026 Content Outline v1.4 (24 Knowledge Areas & Calculation Flags) (CSV)",
+      "description": "Machine-readable table of all 24 official PTCB PTCE Content Outline v1.4 knowledge areas (effective January 6, 2026), 2026 vs 2020 domain weights, scored item counts out of 80, calculation-based flags (*), statutory/clinical anchors, and verified official eCFR/PTCB source links.",
+      "path": "datasets/ptcb-ptce-2026-blueprint-and-benchmarks.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 10803,
+      "hash": "sha256:49e216b0e56a39d5419f291a9b129c4677f554f7c3b75158761d39314949bac2",
+      "rowCount": 24,
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "title": "Creative Commons Attribution 4.0 International",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "canonicalPage": "https://timedmock.com/ptcb-practice-test",
+      "liveDownloadUrl": "https://timedmock.com/data/ptcb-ptce-2026-blueprint-and-benchmarks.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "outline_code",
+            "type": "string"
+          },
+          {
+            "name": "domain_number",
+            "type": "integer"
+          },
+          {
+            "name": "domain_id",
+            "type": "string"
+          },
+          {
+            "name": "domain_label",
+            "type": "string"
+          },
+          {
+            "name": "domain_weight_2026_pct",
+            "type": "number"
+          },
+          {
+            "name": "domain_weight_2020_pct",
+            "type": "number"
+          },
+          {
+            "name": "domain_scored_items_of_80",
+            "type": "integer"
+          },
+          {
+            "name": "calculation_based_flag",
+            "type": "string"
+          },
+          {
+            "name": "title",
+            "type": "string"
+          },
+          {
+            "name": "official_scope",
+            "type": "string"
+          },
+          {
+            "name": "statutory_or_clinical_anchor",
+            "type": "string"
+          },
+          {
+            "name": "source_label",
+            "type": "string"
+          },
+          {
+            "name": "official_source_url",
+            "type": "string"
+          },
+          {
+            "name": "last_verified_date",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "profile": "data-resource",
+      "name": "ptcb-ptce-2026-blueprint-and-benchmarks-json",
+      "title": "US PTCB PTCE 2026 Content Outline, 12 Federal Pharmacy Cutoffs & 2025 Pass Rates (JSON)",
+      "description": "Structured CC BY 4.0 reference covering official January 6, 2026 PTCE Content Outline v1.4 domain weight shifts (Medications 35%, Federal Requirements 18.75%, Patient Safety 23.75%, Order Entry 22.50%), 24 knowledge areas, 12 verbatim-verified eCFR/DEA/EPA federal pharmacy cutoffs, and 2025 PTCB credential pass rates (69% PTCE across 49,253 exams).",
+      "path": "datasets/ptcb-ptce-2026-blueprint-and-benchmarks.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 37762,
+      "hash": "sha256:eadc3c5dd0d8c12002162500eb91151809228d99adfbe67f5b04550892a405b0",
+      "rowCount": 24,
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "title": "Creative Commons Attribution 4.0 International",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "canonicalPage": "https://timedmock.com/ptcb-practice-test",
+      "liveDownloadUrl": "https://timedmock.com/data/ptcb-ptce-2026-blueprint-and-benchmarks.json"
     }
   ]
 }
